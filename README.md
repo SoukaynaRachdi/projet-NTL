@@ -164,9 +164,4 @@ Ce projet a pour objectif de mettre en pratique des compétences en :
 * **Traitement et recherche de données**
 * **Applications multilingues**
 
-## 👩‍💻 Auteur
 
-**Soukaina Rachdi**
-
-licence : informatique décisionnelle 
-GitHub: **SoukainaRachdi**
